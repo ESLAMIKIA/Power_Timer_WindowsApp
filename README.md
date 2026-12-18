@@ -7,7 +7,7 @@ PowerTimer provides a simple interface with quick time presets, a custom timer, 
 ## 🖥️ Preview
 
 <!-- Add your application screenshot here -->
-![PowerTimer Preview](assets/preview.png)
+
 
 ## ✨ Features
 
