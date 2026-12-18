@@ -1,3 +1,4 @@
+
 # ⚡ PowerTimer
 
 A lightweight and modern Windows desktop application for scheduling your PC to **shut down or restart automatically**.
@@ -7,7 +8,7 @@ PowerTimer provides a simple interface with quick time presets, a custom timer, 
 ## 🖥️ Preview
 
 <!-- Add your application screenshot here -->
-
+<img width="516" height="689" alt="Capture" src="https://github.com/user-attachments/assets/e80ed36c-0191-4c94-9703-fdc1cda6d479" />
 
 ## ✨ Features
 
