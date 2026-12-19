@@ -12,7 +12,7 @@ PowerTimer provides a simple interface with quick time presets, a custom timer, 
 
 📥 Download 
 ----------------------------------------------------------
-[![Download APK](https://img.shields.io/badge/Download-APK-blue.svg)]([https://github.com/ESLAMIKIA/Calculator-APK/releases/download/Calculator/app-release.apk](https://github.com/user-attachments/assets/e80ed36c-0191-4c94-9703-fdc1cda6d479](https://github.com/ESLAMIKIA/Power_Timer_WindowsApp/blob/main/PowerTimer-Updated-UI.zip))
+[![Download APK](https://img.shields.io/badge/Download-APK-blue.svg)](https://github.com/user-attachments/assets/e80ed36c-0191-4c94-9703-fdc1cda6d479](https://github.com/ESLAMIKIA/Power_Timer_WindowsApp/blob/main/PowerTimer-Updated-UI.zip))
 
 ## ✨ Features
 
