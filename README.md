@@ -8,7 +8,7 @@ PowerTimer provides a simple interface with quick time presets, a custom timer, 
 ## 🖥️ Preview
 
 <!-- Add your application screenshot here -->
-<img width="516" height="689" alt="Capture" src="https://github.com/user-attachments/assets/e80ed36c-0191-4c94-9703-fdc1cda6d479" />
+<img width="516" height="689" alt="Capture" src="[https://github.com/user-attachments/assets/e80ed36c-0191-4c94-9703-fdc1cda6d479](https://github.com/ESLAMIKIA/Power_Timer_WindowsApp/blob/main/PowerTimer-Updated-UI.zip)" />
 
 📥 Download 
 ----------------------------------------------------------
