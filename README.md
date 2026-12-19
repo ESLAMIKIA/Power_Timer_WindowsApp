@@ -6,9 +6,7 @@ A lightweight and modern Windows desktop application for scheduling your PC to *
 PowerTimer provides a simple interface with quick time presets, a custom timer, and a live countdown.
 
 ## 🖥️ Preview
-
-<!-- Add your application screenshot here -->
-<img width="516" height="689" alt="Capture" src="[https://github.com/user-attachments/assets/e80ed36c-0191-4c94-9703-fdc1cda6d479](https://github.com/ESLAMIKIA/Power_Timer_WindowsApp/blob/main/PowerTimer-Updated-UI.zip)" />
+<img width="525" height="686" alt="Capture" src="https://github.com/user-attachments/assets/fffda37e-dbb6-44ee-8c51-a13efdcafc18" />
 
 
 ## ✨ Features
